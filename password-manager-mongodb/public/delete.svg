@@ -1,0 +1,39 @@
+<svg width="34" height="34" viewBox="0 0 24 24" fill="none" 
+     xmlns="http://www.w3.org/2000/svg" class="trash-icon">
+  <style>
+    .can, .lid {
+      transition: all 0.4s ease;
+      transform-origin: center;
+    }
+
+    .trash-icon:hover .can {
+      transform: scale(1.05) translateY(-2px);
+      filter: drop-shadow(0 6px 10px rgba(255, 0, 0, 0.4));
+    }
+
+    .trash-icon:hover .lid {
+      transform: rotate(-15deg) translateY(-4px);
+    }
+  </style>
+  <g>
+    <!-- Trash Lid -->
+    <rect class="lid" x="8" y="2" width="8" height="2" rx="1" fill="#444"/>
+    <!-- Trash Handle -->
+    <rect x="9" y="4" width="6" height="2" rx="1" fill="url(#handle)" />
+    <!-- Trash Body -->
+    <rect class="can" x="5" y="8" width="14" height="12" rx="2" fill="url(#body)" />
+    <path d="M10 11v5M14 11v5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <linearGradient id="body" x1="5" y1="8" x2="19" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5E5E"/>
+      <stop offset="1" stop-color="#B22222"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="9" y1="4" x2="15" y2="6" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aaa"/>
+      <stop offset="1" stop-color="#333"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+

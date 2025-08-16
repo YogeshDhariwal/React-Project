@@ -1,0 +1,48 @@
+<svg width="30" height="30" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    svg:hover .square-1 {
+      transform: translate(60px, 0px);
+    }
+
+    svg:hover .square-2 {
+      transform: translate(0px, 60px);
+    }
+
+    svg:hover .square-3 {
+      transform: translate(0px, 0px);
+    }
+
+    svg:hover .plus-group {
+      transform: scale(1.2) rotate(20deg);
+    }
+
+    .square {
+      transition: transform 0.5s ease;
+    }
+
+    .plus-group {
+      transition: transform 0.4s ease;
+      transform-origin: 85px 80px;
+      cursor: pointer;
+    }
+  </style>
+
+  <!-- Squares -->
+  <rect class="square square-1" x="0" y="0" width="50" height="50" rx="10" fill="#0F0F2E"/>
+  <rect class="square square-2" x="60" y="0" width="50" height="50" rx="10" fill="#0F0F2E"/>
+  <rect class="square square-3" x="0" y="60" width="50" height="50" rx="10" fill="#0F0F2E"/>
+
+  <!-- Plus Button Background -->
+  <rect x="60" y="60" width="50" height="50" rx="10" fill="#0F0F2E"/>
+
+  <!-- Plus icon made of 5 circles -->
+  <g class="plus-group">
+    <circle cx="85" cy="70" r="5" fill="#FFFFFF"/>
+    <circle cx="85" cy="90" r="5" fill="#FFFFFF"/>
+    <circle cx="75" cy="80" r="5" fill="#FFFFFF"/>
+    <circle cx="95" cy="80" r="5" fill="#FFFFFF"/>
+    <circle cx="85" cy="80" r="5" fill="#FFFFFF"/>
+  </g>
+</svg>
+
+

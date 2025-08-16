@@ -1,0 +1,22 @@
+<svg width="30px" height="30px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background rectangle -->
+  <rect x="20" y="8" width="32" height="40" rx="4" ry="4" fill="#cccccc">
+    <animate attributeName="fill" values="#cccccc; #080f14ff; #cccccc" dur="1.5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Top document copy -->
+  <rect x="12" y="16" width="32" height="40" rx="4" ry="4" fill="#0f0f0fd2" stroke="#999999" stroke-width="2">
+    <animateTransform attributeName="transform"
+                      type="scale"
+                      values="1;1.05;1"
+                      dur="1.5s"
+                      repeatCount="indefinite"
+                      additive="sum"
+                      origin="28 36"/>
+  </rect>
+
+  <!-- Lines on the document to represent text -->
+  <line x1="18" y1="24" x2="36" y2="24" stroke="#999" stroke-width="2" />
+  <line x1="18" y1="30" x2="36" y2="30" stroke="#999" stroke-width="2" />
+  <line x1="18" y1="36" x2="30" y2="36" stroke="#999" stroke-width="2" />
+</svg>
